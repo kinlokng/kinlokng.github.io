@@ -1,0 +1,12 @@
+Domain,Exposure,Outcome,Spearman rho,p value,n,Source DOI
+Air quality,NO₂ concentration,Overall air quality,-0.307,0.144,24,10.5281/zenodo.25449394
+Air quality,NO₂ concentration,Overall comfort,0.289,0.171,24,10.5281/zenodo.25449394
+Acoustic,Noise level,Noise annoyance,0.797,<0.001,24,10.5281/zenodo.25449394
+Acoustic,Noise level,Acoustic comfort (higher score = poorer comfort),0.741,<0.001,24,10.5281/zenodo.25449394
+Thermal,Air temperature,Thermal comfort,-0.383,0.065,24,10.5281/zenodo.25449394
+Thermal,Air temperature,Thermal sensation,0.348,0.095,24,10.5281/zenodo.25449394
+Thermal,Globe temperature,Thermal sensation,0.699,<0.001,24,10.5281/zenodo.25449394
+Thermal,Air velocity,Thermal sensation,-0.236,0.267,24,10.5281/zenodo.25449394
+Greenery,NDVI,Visual comfort,-0.385,0.063,24,10.5281/zenodo.25449394
+Greenery,NDVI,Overall air quality,0.506,0.012,24,10.5281/zenodo.25449394
+Greenery,NDVI,Overall comfort,-0.390,0.060,24,10.5281/zenodo.25449394
