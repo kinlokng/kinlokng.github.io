@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kinlokng.github.io/sitemap.xml
